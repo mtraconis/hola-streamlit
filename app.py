@@ -19,7 +19,7 @@ datos = pd.DataFrame(
     {"Ventas": [v * factor for v in ventas_base.values()]},
     index=list(ventas_base.keys()),
 )
-st.bar_chart(datos)
+st.bar_chart(datos, sort=False)  # respeta el orden lunes → viernes
 
 # 3. Mapa con un punto en Sempere Libros y Café (Parque de Santa Lucía, Centro de Mérida)
 st.header("3. Mapa: Café Sempere, Mérida")
