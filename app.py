@@ -31,3 +31,16 @@ st.caption("Sempere Libros y Café, junto al Parque de Santa Lucía, Centro de M
 st.header("4. ¡Globos!")
 if st.button("Lanzar globos 🎈"):
     st.balloons()
+
+# 5. Datos curiosos de Yucatán
+st.header("5. Datos curiosos de Yucatán")
+datos_curiosos = [
+    "🦖 Frente a la costa de Yucatán está el cráter de Chicxulub, formado por el "
+    "asteroide que hace unos 66 millones de años ayudó a extinguir a los dinosaurios.",
+    "💧 Yucatán casi no tiene ríos en la superficie: el agua corre bajo tierra y "
+    "aflora en miles de cenotes.",
+    "🏛️ Chichén Itzá, en Yucatán, fue elegida en 2007 una de las Nuevas Siete "
+    "Maravillas del Mundo.",
+]
+for dato in datos_curiosos:
+    st.info(dato)
